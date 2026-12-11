@@ -9,7 +9,6 @@ import { trackZaloClick } from '@/lib/gtag'
 
 export function FloatingCTA() {
   const [showTop, setShowTop] = useState(false)
-  const [showMobileCta, setShowMobileCta] = useState(false)
   const pathname = usePathname()
   const normalizedPathname = pathname.replace(/\/$/, '')
   const isPostConstructionPage = normalizedPathname === '/ve-sinh-sau-xay-dung-da-nang'
@@ -21,7 +20,6 @@ export function FloatingCTA() {
       if (!ticking) {
         requestAnimationFrame(() => {
           setShowTop(window.scrollY > 300)
-          setShowMobileCta(window.scrollY > 220)
           ticking = false
         })
         ticking = true
@@ -112,9 +110,7 @@ export function FloatingCTA() {
 
       {/* ─── MOBILE: “Hiện đang hoạt động” status pill ─── */}
       <div
-        className={`md:hidden fixed bottom-[76px] left-3 z-[51] flex items-center gap-1.5 bg-emerald-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg transition-all duration-300 ${
-          showMobileCta ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-3 pointer-events-none'
-        }`}
+        className="md:hidden fixed bottom-[76px] left-3 z-[51] flex items-center gap-1.5 bg-emerald-500 text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-lg"
       >
         <span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse" />
         ĐANG HỖ TRỢ
@@ -122,9 +118,7 @@ export function FloatingCTA() {
 
       {/* ─── MOBILE: Fixed Footer Full Width ─── */}
       <div
-        className={`md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-t border-gray-100 p-3 flex gap-3 shadow-[0_-10px_40px_rgba(0,0,0,0.1)] transition-all duration-300 ${
-          showMobileCta ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-full pointer-events-none'
-        }`}
+        className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-t border-gray-100 p-3 flex gap-3 shadow-[0_-10px_40px_rgba(0,0,0,0.1)]"
         style={{ paddingBottom: 'calc(0.75rem + env(safe-area-inset-bottom))' }}
       >
         <PhoneLink
