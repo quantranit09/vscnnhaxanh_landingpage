@@ -144,18 +144,16 @@ export function FloatingCTA() {
             </span>
           </div>
         </PhoneLink>
-        {!isPostConstructionPage && (
-          <a
-            href="https://zalo.me/0934997265"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={trackZaloClick}
-            className="w-[52px] h-[52px] shrink-0 relative rounded-[18px] overflow-hidden shadow-md active:scale-95 transition-transform"
-            aria-label="Chat Zalo"
-          >
-            <Image src="/images/Logo-Zalo-Arc.webp" alt="Zalo" fill sizes="52px" className="object-cover" />
-          </a>
-        )}
+        <a
+          href="https://zalo.me/0934997265"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={trackZaloClick}
+          className="w-[52px] h-[52px] shrink-0 relative rounded-[18px] overflow-hidden shadow-md active:scale-95 transition-transform"
+          aria-label="Chat Zalo"
+        >
+          <Image src="/images/Logo-Zalo-Arc.webp" alt="Zalo" fill sizes="52px" className="object-cover" />
+        </a>
       </div>
     </>
   )

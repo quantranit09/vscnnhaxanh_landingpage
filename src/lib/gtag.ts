@@ -3,6 +3,7 @@
 // Phone Click    : AW-11498445959/gROpCJTu5pccEIe58eoq        ✅
 // Form Submit    : AW-11498445959/8iHXCIDNlpYcEIe58eoq         ✅
 // Zalo Click     : reuse PHONE_CLICK label (liên hệ trực tiếp) ✅
+// GA4 events     : phone_click / zalo_click — tách riêng số gọi và số Zalo
 // ──────────────────────────────────────────────────────────────────────────────
 
 declare global {
@@ -13,6 +14,7 @@ declare global {
 }
 
 const GOOGLE_ADS_ID = "AW-11498445959";
+const GA4_ID = "G-PSXK2E5C55";
 
 export const CONVERSION = {
   PHONE_CLICK: `${GOOGLE_ADS_ID}/gROpCJTu5pccEIe58eoq`,
@@ -30,6 +32,15 @@ export function fireConversion(sendTo: string) {
     send_to: sendTo,
     value: 1.0,
     currency: "VND",
+  });
+}
+
+/** Gửi riêng vào GA4 (không gửi Google Ads) để phân biệt khách gọi và khách nhắn Zalo */
+function trackContactClick(eventName: "phone_click" | "zalo_click") {
+  window.gtag("event", eventName, {
+    send_to: GA4_ID,
+    page_path: window.location.pathname,
+    transport_type: "beacon",
   });
 }
 
@@ -75,6 +86,8 @@ export function trackPhoneClick(url?: string) {
     return false;
   }
 
+  trackContactClick("phone_click");
+
   // Fallback: if Google doesn't fire event_callback within 1s, navigate anyway
   const fallback = window.setTimeout(navigate, 1000);
 
@@ -100,6 +113,7 @@ export function trackFormSubmit() {
 export function trackZaloClick() {
   if (typeof window === "undefined" || typeof window.gtag !== "function")
     return;
+  trackContactClick("zalo_click");
   window.gtag("event", "conversion", {
     send_to: CONVERSION.ZALO_CLICK,
     value: 1.0,

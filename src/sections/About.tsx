@@ -61,7 +61,7 @@ export function About() {
               {districts.map(d => (
                 <span key={d} className="inline-flex items-center gap-1.5 bg-gray-50 px-3 py-1.5 rounded-md text-sm text-gray-600">
                   <MapPin size={14} className="text-[#2D8B3A]" />
-                  Quận {d}
+                  {d === 'Hòa Vang' ? 'Huyện' : 'Quận'} {d}
                 </span>
               ))}
             </div>

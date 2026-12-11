@@ -330,7 +330,7 @@ export function ServicePage({ service }: { service: ServiceData }) {
                   className="inline-flex items-center gap-1.5 bg-white px-4 py-2 rounded-full text-sm font-medium text-gray-700 border border-gray-200 shadow-sm"
                 >
                   <MapPin size={13} className="text-[#2D8B3A]" />
-                  Quận {district}
+                  {district === 'Hòa Vang' ? 'Huyện' : 'Quận'} {district}
                 </span>
               )
             )}

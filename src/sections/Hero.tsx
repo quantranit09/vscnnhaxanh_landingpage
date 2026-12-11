@@ -105,7 +105,7 @@ export function Hero() {
               <div className="bg-amber-100 p-1.5 rounded-full text-amber-600 mt-0.5">
                 <CheckCircle2 size={14} className="stroke-[3]" />
               </div>
-              <span className="text-sm font-medium text-gray-700 leading-tight">100% hài lòng mới thanh toán</span>
+              <span className="text-sm font-medium text-gray-700 leading-tight">Xuất hóa đơn VAT đầy đủ</span>
             </div>
           </div>
         </div>

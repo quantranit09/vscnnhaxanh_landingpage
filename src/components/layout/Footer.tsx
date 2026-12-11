@@ -77,8 +77,7 @@ export function Footer() {
               <li className="flex items-start gap-3 text-white/75 text-sm">
                 <Clock size={16} className="mt-0.5 shrink-0 text-[#5AB645]" />
                 <div>
-                  <div>Thứ 2 – Thứ 7: 7:00 – 20:00</div>
-                  <div>Chủ nhật: 8:00 – 17:00</div>
+                  <div>Thứ 2 – Chủ nhật: 7:00 – 21:00</div>
                 </div>
               </li>
               <li className="flex items-center gap-3 text-white/75 text-sm">

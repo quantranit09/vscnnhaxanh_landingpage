@@ -25,7 +25,7 @@ const contactInfo = [
   },
   { icon: Phone, title: "Hotline & Zalo", detail: "0934.997.265" },
   { icon: Mail, title: "Email", detail: "canhquan.work@gmail.com" },
-  { icon: Clock, title: "Giờ hoạt động", detail: "Thứ 2-7: 7:00-20:00\nChủ nhật: 8:00-17:00" },
+  { icon: Clock, title: "Giờ hoạt động", detail: "Thứ 2 – Chủ nhật\n7:00 – 21:00" },
 ];
 
 export function Contact() {

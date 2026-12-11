@@ -49,7 +49,7 @@ const usps = [
     icon: MapPin,
     title: 'Phủ Sóng Toàn Đà Nẵng',
     description:
-      'Phục vụ toàn bộ 6 quận huyện: Hải Châu, Thanh Khê, Liên Chiểu, Ngũ Hành Sơn, Cẩm Lệ, Sơn Trà. Di chuyển nhanh, đến đúng giờ hẹn.',
+      'Phục vụ 6 quận Hải Châu, Thanh Khê, Liên Chiểu, Ngũ Hành Sơn, Cẩm Lệ, Sơn Trà và huyện Hòa Vang. Di chuyển nhanh, đến đúng giờ hẹn.',
     iconBg: 'bg-rose-50',
     iconColor: 'text-rose-600',
   },
