@@ -58,13 +58,6 @@ export function JsonLd() {
     priceRange: '₫₫',
     currenciesAccepted: 'VND',
     paymentAccepted: 'Tiền mặt, Chuyển khoản',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: 4.9,
-      reviewCount: 100,
-      bestRating: 5,
-      worstRating: 1,
-    },
     sameAs: ['https://www.facebook.com/vesinhcongnghiepnhaxanh'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',

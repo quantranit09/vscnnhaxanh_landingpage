@@ -28,8 +28,8 @@ function QuickCTA({ service }: { service: ServiceData }) {
         {/* Client component handles onClick tracking */}
         <ServiceCTAButtons phone="tel:+84934997265" />
         <p className="text-white/60 text-sm mt-6 flex items-center justify-center gap-1.5">
-          <Star className="fill-amber-400 text-amber-400" size={14} />
-          4.9/5 từ 100+ khách hàng tại Đà Nẵng
+          <CheckCircle2 className="text-emerald-300" size={14} />
+          100+ khách hàng tại Đà Nẵng đã tin dùng
         </p>
       </div>
     </section>

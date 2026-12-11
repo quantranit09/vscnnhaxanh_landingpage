@@ -98,13 +98,8 @@ export function Testimonials() {
           >
             <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full blur-2xl -mt-10 -mr-10"></div>
             <div className="absolute bottom-0 left-0 w-32 h-32 bg-black/10 rounded-full blur-2xl -mb-10 -ml-10"></div>
-            <div className="text-5xl font-black mb-2 relative z-10">4.9/5</div>
-            <div className="flex gap-1 mb-4 relative z-10">
-              {[1, 2, 3, 4, 5].map((i) => (
-                <Star key={i} size={20} className="fill-white text-white" />
-              ))}
-            </div>
-            <p className="text-emerald-100 font-medium relative z-10">Trung bình đánh giá từ 100+ khách hàng tại Đà Nẵng</p>
+            <div className="text-5xl font-black mb-4 relative z-10">100+</div>
+            <p className="text-emerald-100 font-medium relative z-10">Khách hàng tại Đà Nẵng đã tin dùng dịch vụ Nhà Xanh</p>
           </motion.div>
         </div>
       </div>

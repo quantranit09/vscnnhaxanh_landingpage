@@ -79,12 +79,8 @@ export function Hero() {
 
           {/* Social proof micro-copy — right under CTAs */}
           <p className="text-[13px] text-gray-500 mb-8 lg:mb-10 flex items-center gap-1.5 animate-[fadeInUp_0.5s_ease-out_0.5s_both]">
-            <Star size={13} className="fill-amber-400 text-amber-400 shrink-0" />
-            <Star size={13} className="fill-amber-400 text-amber-400 shrink-0" />
-            <Star size={13} className="fill-amber-400 text-amber-400 shrink-0" />
-            <Star size={13} className="fill-amber-400 text-amber-400 shrink-0" />
-            <Star size={13} className="fill-amber-400 text-amber-400 shrink-0" />
-            <span className="ml-0.5"><strong className="text-gray-700">4.9/5</strong> · 100+ khách hàng · Phản hồi trong 30 phút</span>
+            <CheckCircle2 size={14} className="text-emerald-600 shrink-0" />
+            <span><strong className="text-gray-700">100+ khách hàng</strong> tại Đà Nẵng · Phản hồi trong 30 phút</span>
           </p>
 
           {/* Feature highlights */}
